@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — EDVANTIS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar">Trade-only supplier · Wholesale accounts by approval · <a href="account.html">Open an account →</a></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <!-- IMAGE: images/logo.webp -->
+        <img src="images/logo.webp" alt="EDVANTIS logo" onerror="this.style.display='none'" />
+        <span class="logo-text">EDVAN<span>TIS</span></span>
+      </a>
+      <form class="search" onsubmit="return false;"><input type="text" placeholder="Search catalog…" /><button>Search</button></form>
+      <div class="header-actions">
+        <a href="account.html"><span class="ico">👤</span>Account</a>
+        <a href="account.html"><span class="ico">🛒</span>Trade Order</a>
+      </div>
+    </div>
+    <nav class="mainnav"><ul>
+      <li><a href="products.html?cat=Body%20Jewelry">Body Jewelry</a></li><li><a href="products.html?cat=Tattoo%20Supplies">Tattoo Supplies</a></li>
+      <li><a href="products.html?cat=Piercing%20Supplies">Piercing Supplies</a></li><li><a href="products.html?cat=Aftercare">Aftercare</a></li>
+      <li><a href="products.html?cat=Tools%20%26%20Equipment">Tools & Equipment</a></li><li><a href="products.html?cat=Apparel">Apparel</a></li>
+      <li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></nav>
+  </header>
+
+  <div class="page-head">
+    <h1>Contact EDVANTIS</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+  </div>
+
+  <section class="section">
+    <div class="container" style="display:grid; grid-template-columns:1fr 1fr; gap:48px;">
+
+      <!-- LEFT: contact info -->
+      <div>
+        <h2 style="margin-bottom:18px;">Get in Touch</h2>
+        <p style="color:var(--color-muted); margin-bottom:24px;">
+          Whether you want to open a wholesale account, request a quote or check stock —
+          our trade team is here to help.
+        </p>
+
+        <div class="b2b-note" style="margin-bottom:18px;">
+          <strong>Wholesale accounts &amp; pricing</strong><br />
+          Email <a href="mailto:info@edvantisgroup.co">info@edvantisgroup.co</a> to open an account.
+        </div>
+
+        <ul style="list-style:none; line-height:2.2;">
+          <li>✉️ <strong>Email:</strong> <a href="mailto:info@edvantisgroup.co">info@edvantisgroup.co</a></li>
+          <li>🕘 <strong>Hours:</strong> Mon–Fri, 9:00–17:00</li>
+          <li>🌍 <strong>Shipping:</strong> Worldwide to approved trade accounts</li>
+        </ul>
+
+        <!-- IMAGE: images/contact-map.webp — stylised map / city graphic for HQ location placeholder.
+             See CODEX_IMAGE_GUIDE.md → contact-map.webp -->
+        <img src="images/contact-map.webp" alt="EDVANTIS location" style="border-radius:8px; margin-top:24px; height:240px; width:100%; object-fit:cover;" />
+      </div>
+
+      <!-- RIGHT: message form -->
+      <div class="form-card" style="margin:0;">
+        <h2>Send a Message</h2>
+        <p class="lead">We typically reply within one business day.</p>
+        <!-- Demo form — pre-fills an email to info@edvantisgroup.co -->
+        <form id="account-form" action="mailto:info@edvantisgroup.co" method="post" enctype="text/plain">
+          <div class="form-row"><label>Name *</label><input type="text" name="name" required /></div>
+          <div class="form-row"><label>Business Email *</label><input type="email" name="email" required /></div>
+          <div class="form-row"><label>Subject</label><input type="text" name="subject" /></div>
+          <div class="form-row"><label>Message *</label><textarea name="message" required></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+          <p class="form-note">Or email us directly at <a href="mailto:info@edvantisgroup.co">info@edvantisgroup.co</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="brandblock"><span class="logo-text" style="color:#fff;">EDVAN<span style="color:var(--color-brand)">TIS</span></span>
+        <p style="margin-top:14px;">Trade-only supplier of professional body jewelry, tattoo and piercing supplies.</p></div>
+      <div><h4>Shop</h4><ul><li><a href="products.html?cat=Body%20Jewelry">Body Jewelry</a></li><li><a href="products.html?cat=Tattoo%20Supplies">Tattoo Supplies</a></li>
+        <li><a href="products.html?cat=Piercing%20Supplies">Piercing Supplies</a></li><li><a href="products.html?cat=Aftercare">Aftercare</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="account.html">Open an Account</a></li>
+        <li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Trade Accounts</h4><ul><li>Wholesale by approval</li>
+        <li><a href="mailto:info@edvantisgroup.co">info@edvantisgroup.co</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom">© 2026 EDVANTIS Group. All rights reserved.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

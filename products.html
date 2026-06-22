@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog — EDVANTIS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar">Trade-only supplier · Wholesale accounts by approval · <a href="account.html">Open an account →</a></div>
+
+  <!-- HEADER (same as index) -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <!-- IMAGE: images/logo.webp -->
+        <img src="images/logo.webp" alt="EDVANTIS logo" onerror="this.style.display='none'" />
+        <span class="logo-text">EDVAN<span>TIS</span></span>
+      </a>
+      <form class="search" onsubmit="return false;">
+        <input type="text" placeholder="Search catalog…" /><button>Search</button>
+      </form>
+      <div class="header-actions">
+        <a href="account.html"><span class="ico">👤</span>Account</a>
+        <a href="account.html"><span class="ico">🛒</span>Trade Order</a>
+      </div>
+    </div>
+    <nav class="mainnav"><ul>
+      <li><a href="products.html?cat=Body%20Jewelry">Body Jewelry</a></li>
+      <li><a href="products.html?cat=Tattoo%20Supplies">Tattoo Supplies</a></li>
+      <li><a href="products.html?cat=Piercing%20Supplies">Piercing Supplies</a></li>
+      <li><a href="products.html?cat=Aftercare">Aftercare</a></li>
+      <li><a href="products.html?cat=Tools%20%26%20Equipment">Tools & Equipment</a></li>
+      <li><a href="products.html?cat=Apparel">Apparel</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></nav>
+  </header>
+
+  <!-- PAGE HEAD (title filled by main.js from ?cat=) -->
+  <div class="page-head">
+    <h1 id="catalog-title">Catalog</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> / <span id="catalog-crumb">Catalog</span></div>
+  </div>
+
+  <!-- ============================================================
+       CATALOG — products are rendered by js/main.js, filtered by the
+       ?cat= query string and the sidebar checkboxes. Data lives in
+       EDVANTIS_PRODUCTS (js/main.js). Images map to images/prod-N.webp
+       (see CODEX_IMAGE_GUIDE.md).
+       ============================================================ -->
+  <section class="section">
+    <div class="container shop-layout">
+
+      <!-- SIDEBAR FILTERS -->
+      <aside class="filters">
+        <h4>Category</h4>
+        <!-- Category links set ?cat=; active one highlighted by main.js -->
+        <a class="cat-filter" href="products.html">All Products</a>
+        <a class="cat-filter" href="products.html?cat=Body%20Jewelry">Body Jewelry</a>
+        <a class="cat-filter" href="products.html?cat=Tattoo%20Supplies">Tattoo Supplies</a>
+        <a class="cat-filter" href="products.html?cat=Piercing%20Supplies">Piercing Supplies</a>
+        <a class="cat-filter" href="products.html?cat=Aftercare">Aftercare</a>
+        <a class="cat-filter" href="products.html?cat=Tools%20%26%20Equipment">Tools &amp; Equipment</a>
+        <a class="cat-filter" href="products.html?cat=Apparel">Apparel</a>
+
+        <h4>Material</h4>
+        <!-- These check against product.material and filter live (no reload) -->
+        <label><input type="checkbox" class="mat-filter" value="Titanium" />Titanium (ASTM F-136)</label>
+        <label><input type="checkbox" class="mat-filter" value="Steel" />Surgical Steel 316L</label>
+
+        <p class="form-note" style="margin-top:18px;">
+          Wholesale pricing is shown to approved accounts only.
+          <a href="account.html">Open an account</a>.
+        </p>
+      </aside>
+
+      <!-- PRODUCT GRID (injected by main.js) -->
+      <div>
+        <div class="prod-grid" id="catalog-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="brandblock">
+        <span class="logo-text" style="color:#fff;">EDVAN<span style="color:var(--color-brand)">TIS</span></span>
+        <p style="margin-top:14px;">Trade-only supplier of professional body jewelry, tattoo and piercing supplies.</p>
+      </div>
+      <div><h4>Shop</h4><ul>
+        <li><a href="products.html?cat=Body%20Jewelry">Body Jewelry</a></li><li><a href="products.html?cat=Tattoo%20Supplies">Tattoo Supplies</a></li>
+        <li><a href="products.html?cat=Piercing%20Supplies">Piercing Supplies</a></li><li><a href="products.html?cat=Aftercare">Aftercare</a></li></ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="about.html">About</a></li><li><a href="account.html">Open an Account</a></li>
+        <li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Trade Accounts</h4><ul>
+        <li>Wholesale by approval</li><li><a href="mailto:info@edvantisgroup.co">info@edvantisgroup.co</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom">© 2026 EDVANTIS Group. All rights reserved.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

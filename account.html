@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open a Wholesale Account — EDVANTIS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar">Trade-only supplier · Wholesale accounts by approval · <a href="account.html">Open an account →</a></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <!-- IMAGE: images/logo.webp -->
+        <img src="images/logo.webp" alt="EDVANTIS logo" onerror="this.style.display='none'" />
+        <span class="logo-text">EDVAN<span>TIS</span></span>
+      </a>
+      <form class="search" onsubmit="return false;"><input type="text" placeholder="Search catalog…" /><button>Search</button></form>
+      <div class="header-actions">
+        <a href="account.html"><span class="ico">👤</span>Account</a>
+        <a href="account.html"><span class="ico">🛒</span>Trade Order</a>
+      </div>
+    </div>
+    <nav class="mainnav"><ul>
+      <li><a href="products.html?cat=Body%20Jewelry">Body Jewelry</a></li><li><a href="products.html?cat=Tattoo%20Supplies">Tattoo Supplies</a></li>
+      <li><a href="products.html?cat=Piercing%20Supplies">Piercing Supplies</a></li><li><a href="products.html?cat=Aftercare">Aftercare</a></li>
+      <li><a href="products.html?cat=Tools%20%26%20Equipment">Tools & Equipment</a></li><li><a href="products.html?cat=Apparel">Apparel</a></li>
+      <li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></nav>
+  </header>
+
+  <div class="page-head">
+    <h1>Open a Wholesale Account</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> / Open an Account</div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- ============================================================
+           B2B ACCOUNT LOGIC
+           EDVANTIS does NOT use public/online self-signup or live
+           pricing. Account opening is handled MANUALLY by the team.
+           Primary path: email info@edvantisgroup.co
+           The form below is a convenience that pre-fills an email
+           (mailto) — there is no backend database here.
+           ============================================================ -->
+
+      <div class="form-card">
+        <h2>Apply for Trade Access</h2>
+        <p class="lead">EDVANTIS supplies licensed studios, distributors and resellers only.
+           Submit your business details and our team will review your application.</p>
+
+        <!-- This form opens the user's email client pre-addressed to info@edvantisgroup.co.
+             Replace `action`/JS with a real backend or CRM endpoint when ready. -->
+        <form id="account-form"
+              action="mailto:info@edvantisgroup.co"
+              method="post" enctype="text/plain">
+          <div class="form-row">
+            <label>Business / Studio Name *</label>
+            <input type="text" name="business" required />
+          </div>
+          <div class="form-row">
+            <label>Contact Name *</label>
+            <input type="text" name="contact" required />
+          </div>
+          <div class="form-row">
+            <label>Business Email *</label>
+            <input type="email" name="email" required />
+          </div>
+          <div class="form-row">
+            <label>Phone</label>
+            <input type="tel" name="phone" />
+          </div>
+          <div class="form-row">
+            <label>Business Type *</label>
+            <select name="type" required>
+              <option value="">Select…</option>
+              <option>Tattoo Studio</option>
+              <option>Piercing Studio</option>
+              <option>Distributor / Reseller</option>
+              <option>Other (specify in notes)</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label>License / Tax ID</label>
+            <input type="text" name="license" placeholder="Business license or tax registration number" />
+          </div>
+          <div class="form-row">
+            <label>Notes</label>
+            <textarea name="notes" placeholder="Tell us about your studio and what you'd like to order…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;">Submit Application</button>
+
+          <p class="form-note">
+            Prefer to email directly? Send your business details to
+            <a href="mailto:info@edvantisgroup.co">info@edvantisgroup.co</a>
+            and our team will set up your account, unlock wholesale pricing and assign an
+            account manager — usually within 1–2 business days.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="brandblock"><span class="logo-text" style="color:#fff;">EDVAN<span style="color:var(--color-brand)">TIS</span></span>
+        <p style="margin-top:14px;">Trade-only supplier of professional body jewelry, tattoo and piercing supplies.</p></div>
+      <div><h4>Shop</h4><ul><li><a href="products.html?cat=Body%20Jewelry">Body Jewelry</a></li><li><a href="products.html?cat=Tattoo%20Supplies">Tattoo Supplies</a></li>
+        <li><a href="products.html?cat=Piercing%20Supplies">Piercing Supplies</a></li><li><a href="products.html?cat=Aftercare">Aftercare</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="account.html">Open an Account</a></li>
+        <li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Trade Accounts</h4><ul><li>Wholesale by approval</li>
+        <li><a href="mailto:info@edvantisgroup.co">info@edvantisgroup.co</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom">© 2026 EDVANTIS Group. All rights reserved.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
